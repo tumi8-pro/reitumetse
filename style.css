@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  color: var(--page-text);
+  background-color: var(--page-bg);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+:root {
+  color-scheme: light;
+  --page-bg: #fff;
+  --page-text: #222;
+  --card-bg: #fff;
+  --border-color: #ccc;
+  --accent-text: blue;
+}
+body.dark-mode {
+  color-scheme: dark;
+  --page-bg: #171b22;
+  --page-text: #e8edf3;
+  --card-bg: #222a35;
+  --border-color: #46515f;
+  --accent-text: #8db7ff;
+}
+body.dark-mode .navbar { background-color: #172332 !important; }
+body.dark-mode .card,
+body.dark-mode .form-control,
+body.dark-mode .form-select,
+body.dark-mode .table {
+  color: var(--page-text);
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+}
+body.dark-mode .form-control::placeholder { color: #adb8c6; }
+body.dark-mode .table { --bs-table-color: var(--page-text); --bs-table-bg: var(--card-bg); --bs-table-border-color: var(--border-color); }
+body.dark-mode .welcome { background-color: #222d3c; }
+body.dark-mode .welcome h1,
+body.dark-mode .section-title { color: var(--accent-text); }
+body.dark-mode .yellow-section { color: var(--page-text); background-color: #373225; }
+body.dark-mode .card a { color: #ff8f8f; }
+body.dark-mode footer { background-color: #172332 !important; }
+
+.navbar-brand {
+  font-weight: bold;
+}
+.welcome {
+  background-color: #e8f0ff;
+  border-bottom: 5px solid #ffcc00;
+  padding: 65px 15px;
+  text-align: center;
+}
+.welcome h1 {
+  color: blue;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+.welcome p {
+  font-size: 18px;
+}
+.section-title {
+  color: blue;
+  margin-bottom: 20px;
+}
+.card {
+  border: 1px solid #cccccc;
+}
+.card-img-top {
+  height: 190px;
+  object-fit: cover;
+}
+.card a {
+  color: red;
+}
+.yellow-section {
+  background-color: #fff2bf;
+}
+.gallery-slide {
+  height: 430px;
+  object-fit: cover;
+}
+footer {
+  margin-top: 30px;
+}
+@media (max-width: 600px) {
+  .welcome {
+    padding: 40px 15px;
+  }
+  .welcome h1 {
+    font-size: 28px;
+  }
+  .gallery-slide {
+    height: 250px;
+  }
+}
